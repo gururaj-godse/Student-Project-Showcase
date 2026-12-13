@@ -1,0 +1,297 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.auth-card h1 {
+  color: #1e3a8a;
+  font-size: 25px;
+}
+
+.auth-card p {
+  color: #64748b;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.auth-card form button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.switch-button {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+
+
+/* Dashboard Layout */
+.dashboard {
+  min-height: 100vh;
+  background: #f3f6fb;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.dashboard-header {
+  background: #172554;
+  color: white;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.dashboard-header button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* Main Content */
+.dashboard-content {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.dashboard-content h2 {
+  font-size: 28px;
+  text-transform: capitalize;
+  margin-bottom: 8px;
+}
+
+.dashboard-content > p {
+  color: #64748b;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+  background: white;
+  padding: 28px;
+  margin-top: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-card h3 {
+  margin-top: 0;
+  color: #172554;
+  font-size: 21px;
+}
+
+.dashboard-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Forms */
+.dashboard-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.dashboard-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.dashboard-card input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.dashboard-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  width: fit-content;
+}
+
+.dashboard-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Assignment Items */
+.assignment-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 16px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.assignment-item p {
+  margin: 5px 0;
+}
+
+.message {
+  color: #2563eb;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .dashboard-header {
+    padding: 20px;
+  }
+
+  .dashboard-content {
+    margin: 25px auto;
+  }
+
+  .dashboard-card {
+    padding: 20px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 21px;
+  }
+}
+
+
+
+.dashboard-card textarea {
+  width: 100%;
+  min-height: 110px;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  resize: vertical;
+}
+
+
+.review-form {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.review-form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.review-form select,
+.review-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.review-form textarea {
+  min-height: 100px;
+  font-family: Arial, sans-serif;
+}
+
+
+
+.project-reviews {
+  margin-top: 18px;
+  padding: 15px;
+  background: #f3f6fb;
+  border-radius: 8px;
+}
+
+.project-reviews h4 {
+  margin-bottom: 12px;
+  color: #243b64;
+}
+
+.review-item {
+  background: white;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border-left: 4px solid #2563eb;
+}
+
+.review-item p {
+  margin: 7px 0;
+  color: #333;
+}
+
+
